@@ -1,0 +1,1 @@
+{\n  "name": "oto-parca-platformu-backend",\n  "version": "1.0.0",\n  "dependencies": {\n    "express": "^4.17.1",\n    "mongoose": "^5.10.9",\n    "dotenv": "^8.2.0",\n    "bcryptjs": "^2.4.3",\n    "jsonwebtoken": "^8.5.1",\n    "nodemon": "^2.0.4"\n  }\n}
