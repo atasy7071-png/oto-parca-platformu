@@ -1,0 +1,1 @@
+# oto-parca-platformu
